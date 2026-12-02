@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>王致綱 | 蝕刻工程師作品集</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #0b1120;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+    }
+    .grid-bg {
+      background-image: linear-gradient(to right, rgba(34, 211, 238, 0.05) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="grid-bg min-h-screen flex flex-col">
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur border-b border-cyan-500/20">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#top" class="text-cyan-400 font-bold tracking-wider text-lg">WANG.CHIH-KANG</a>
+      <nav class="flex gap-5 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-cyan-400 transition">ABOUT</a>
+        <a href="#skills" class="hover:text-cyan-400 transition">SKILLS</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">PROJECTS</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1 max-w-5xl mx-auto px-6 py-12 space-y-20">
+    <!-- Hero -->
+    <section class="pt-6 space-y-6">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs tracking-wide">
+        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+        ENGINEER PORTFOLIO · 2027 應屆畢業生
+      </div>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight">
+        王致綱 <span class="text-cyan-400">× 蝕刻工程師</span>
+      </h1>
+      <p class="text-lg text-slate-300 max-w-2xl leading-relaxed">
+        具備南亞科技決策支援課四年實習異常處理經驗，結合資訊系統與硬體技術士基礎，致力於半導體製程穩定與問題排除。
+      </p>
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="#projects" class="px-5 py-2.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold transition">
+          查看作品集
+        </a>
+        <a href="#contact" class="px-5 py-2.5 rounded-lg border border-slate-700 hover:border-cyan-400 text-slate-200 transition">
+          聯絡方式
+        </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="space-y-6">
+      <h2 class="text-2xl font-bold text-white border-l-4 border-cyan-400 pl-3">ABOUT｜關於我與學經歷</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="md:col-span-2 bg-slate-900/80 border border-slate-800 rounded-xl p-6 space-y-4 leading-relaxed text-slate-300">
+          <p>
+            我是一位做事認真負責、積極主動且樂於學習的人，面對工作上的挑戰，始終保持正向積極的態度，勇於接受新事物，並主動尋找解決問題的方法。
+          </p>
+          <p>
+            在過去的學習與工作經驗中，我培養了良好的責任感、溝通協調能力及問題處理能力，也深知團隊合作的重要性，能夠與同事保持良好溝通，共同完成工作目標。未來希望能將所學運用於蝕刻製程與設備領域，持續精進專業技能，為團隊及公司創造更多價值。
+          </p>
+        </div>
+        <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-6 space-y-4">
+          <div>
+            <div class="text-xs text-cyan-400 font-semibold uppercase tracking-wider">學歷背景</div>
+            <div class="text-white font-semibold mt-1">台北城市科技大學</div>
+            <div class="text-sm text-slate-400">資訊科｜預計 2027 年 6 月畢業</div>
+          </div>
+          <div class="border-t border-slate-800 pt-4">
+            <div class="text-xs text-cyan-400 font-semibold uppercase tracking-wider">實習經歷</div>
+            <div class="text-white font-semibold mt-1">南亞科技股份有限公司</div>
+            <div class="text-sm text-slate-400">決策支援課實習（4 年）｜具備豐富異常處理與跨團隊協調經驗</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <h2 class="text-2xl font-bold text-white border-l-4 border-cyan-400 pl-3">SKILLS｜專業技能與證照</h2>
+        <span class="text-xs text-slate-400">※ 部分技能敘述為範例參考，可依實際練習內容自行調整</span>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Skill 1 -->
+        <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-white">Python 程式設計</h3>
+            <span class="px-2.5 py-0.5 text-xs rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">學習中</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            <strong>具體證據：</strong>練習撰寫基礎資料整理與邏輯判斷腳本，輔助處理日常數據核對與重複性作業。（範例參考，可替換為實際寫過的程式名稱）
+          </p>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-white">AI 工具與 Prompt 協作</h3>
+            <span class="px-2.5 py-0.5 text-xs rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">熟悉應用</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            <strong>具體證據：</strong>熟練運用 ChatGPT 與 Gemini 進行架構發想、文案梳理與網頁原型迭代除錯，獨立完成《凌晨 00:17》劇情腳本結構與個人作品集網頁建置。
+          </p>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-white">硬體維護與網路架構</h3>
+            <span class="px-2.5 py-0.5 text-xs rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">熟悉</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            <strong>具體證據：</strong>考取中華民國技術士「電腦硬體裝修乙級」與「網路架設丙級」雙證照，具備系統硬體拆裝、故障排除與基礎網路連線除錯能力。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="space-y-6">
+      <h2 class="text-2xl font-bold text-white border-l-4 border-cyan-400 pl-3">PROJECTS｜精選作品</h2>
+
+      <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-6 md:p-8 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800 pb-4">
+          <div>
+            <div class="text-xs text-cyan-400 font-semibold uppercase tracking-wider">互動敘事設計專案</div>
+            <h3 class="text-2xl font-bold text-white mt-1">凌晨 00:17｜互動對話遊戲</h3>
+          </div>
+          <a href="https://docs.google.com/presentation/d/1dOfUp-TucNR1_vV3pfcg63jbq2Hp-dydUzQmh090aio/edit?usp=sharing"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 text-sm font-medium transition">
+            開啟 Google 簡報作品 ↗
+          </a>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 text-sm">
+          <div class="bg-slate-950/60 p-4 rounded-lg border border-slate-800/80">
+            <div class="text-cyan-400 font-bold text-xs mb-1">WHAT｜解決問題</div>
+            <p class="text-slate-300">打造免安裝、透過投影片超連結即可遊玩的多分支懸疑互動小說體驗。</p>
+          </div>
+          <div class="bg-slate-950/60 p-4 rounded-lg border border-slate-800/80">
+            <div class="text-cyan-400 font-bold text-xs mb-1">TOOLS｜使用工具</div>
+            <p class="text-slate-300">Google 簡報頁面跳轉邏輯、AI 輔助故事大綱與對話潤飾。</p>
+          </div>
+          <div class="bg-slate-950/60 p-4 rounded-lg border border-slate-800/80">
+            <div class="text-cyan-400 font-bold text-xs mb-1">MY ROLE｜本人貢獻</div>
+            <p class="text-slate-300">獨立負責世界觀設定、22 頁劇情分支樹設計、線索伏筆與結局邏輯串接。</p>
+          </div>
+          <div class="bg-slate-950/60 p-4 rounded-lg border border-slate-800/80">
+            <div class="text-cyan-400 font-bold text-xs mb-1">CHALLENGE｜開發困難</div>
+            <p class="text-slate-300">多條支線交錯時容易出現死路或邏輯矛盾，需反覆驗證每個選項的跳轉節點。</p>
+          </div>
+          <div class="bg-slate-950/60 p-4 rounded-lg border border-slate-800/80">
+            <div class="text-cyan-400 font-bold text-xs mb-1">RESULT｜最終成果</div>
+            <p class="text-slate-300">完成 22 頁完整互動簡報，包含 4 種主線結局與 1 個隱藏結局。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="space-y-6">
+      <h2 class="text-2xl font-bold text-white border-l-4 border-cyan-400 pl-3">CONTACT｜聯絡方式</h2>
+      <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-slate-300 text-sm">歡迎與我聯繫討論蝕刻工程師相關職缺或實習合作機會：</p>
+          <p id="email-text" class="text-xl font-mono text-cyan-400 font-semibold mt-1">hans940117@gmail.com</p>
+        </div>
+        <button onclick="copyEmail()" id="copy-btn"
+                class="px-5 py-2.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition cursor-pointer">
+          複製 Email
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+    © 2026 王致綱 · Engineer Portfolio
+  </footer>
+
+  <script>
+    function copyEmail() {
+      const email = document.getElementById('email-text').innerText;
+      navigator.clipboard.writeText(email).then(() => {
+        const btn = document.getElementById('copy-btn');
+        btn.innerText = '已複製！';
+        setTimeout(() => { btn.innerText = '複製 Email'; }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
